@@ -53,6 +53,12 @@ A curated collection of open source software and AI tools I've found useful. Gre
 | **LandscapioAI** | [landscapioai.com](https://www.landscapioai.com/) | AI landscape design generator for before/after yard visualizations, cost estimates, planting guides, and contractor-ready plans. |
 | **Kite** | [kite.new](https://kite.new) | Collaborative design tool where AI agents (Claude, ChatGPT, Cursor) draw editable layers in the same file your team edits. Free plan with unlimited editors. |
 
+### Developer APIs
+
+| Name | Link | Description |
+|------|------|-------------|
+| **Free LLM API Hub** | [freellmapihub.com](https://freellmapihub.com) | Compare LLM APIs that have a free tier or trial credits: limits, card requirement and the date each one was last checked. |
+
 ---
 
 ## 💡 Why This List?
