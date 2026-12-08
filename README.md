@@ -57,6 +57,7 @@ A curated collection of open source software and AI tools I've found useful. Gre
 
 | Name | Link | Description |
 |------|------|-------------|
+| **500Toolbox** | [500toolbox.com](https://www.500toolbox.com/) | Free collection of 500+ online tools — PDF, image, converters, calculators, developer utilities and AI tools — mostly running in the browser with no sign-up, plus a REST API and MCP server for AI agents. |
 | **Free LLM API Hub** | [freellmapihub.com](https://freellmapihub.com) | Compare LLM APIs that have a free tier or trial credits: limits, card requirement and the date each one was last checked. |
 
 ---
