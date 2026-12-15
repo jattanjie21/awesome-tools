@@ -60,6 +60,7 @@ A curated collection of open source software and AI tools I've found useful. Gre
 | **500Toolbox** | [500toolbox.com](https://www.500toolbox.com/) | Free collection of 500+ online tools — PDF, image, converters, calculators, developer utilities and AI tools — mostly running in the browser with no sign-up, plus a REST API and MCP server for AI agents. |
 | **AutoCat** | [autocatsol.com](https://autocatsol.com/) | Free Solana on-chain tools that run in the browser on public RPC data — token scans, holder and bundle checks, priority-fee and slippage figures — plus a read-only MCP server and a zero-dependency CLI for agents. |
 | **Free LLM API Hub** | [freellmapihub.com](https://freellmapihub.com) | Compare LLM APIs that have a free tier or trial credits: limits, card requirement and the date each one was last checked. |
+| **Health Vietnam** | [healthvietnam.com](https://healthvietnam.com/en/ai-agent) | Free zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), OpenAPI 3.1 REST endpoints, 16 browser-private clinical calculators, and 5 CC BY 4.0 `SKILL.md` agent skills ([GitHub](https://github.com/healthvietnam/healthvietnam.com)) across an 8-language medical directory. |
 
 ---
 
