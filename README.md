@@ -33,6 +33,7 @@ A curated collection of open source software and AI tools I've found useful. Gre
 | Name | Link | Description |
 |------|------|-------------|
 | **Kilobat CLI** | [GitHub](https://github.com/seifip/kilobat-cli) | macOS network diagnostics with JSON output and a local MCP server. |
+|**NetworkTests**|[link](https://networktests.com)|Free browser-based packet loss, latency and jitter test over UDP/WebRTC, plus MTR, DNS and VPN/DNS-leak diagnostics; no signup.|
 
 ---
 
