@@ -56,6 +56,7 @@ A curated collection of open source software and AI tools I've found useful. Gre
 | **SpokesX** | [spokesx.com](https://www.spokesx.com/) | AI spokesperson and prompt-based short-form video marketing workspace with reusable AIGC actors, pre-publish review, and [7 free no-login video planning tools](https://www.spokesx.com/tools) (paid studio plans from $35/mo billed yearly or $49/mo monthly). |
 | **Magic Hour** | [magichour.ai](https://magichour.ai/) | Browser-based AI video, image, and audio creation and editing platform (text-to-video, image-to-video, lip sync, AI image editor, voice generator) with a free tier and [API/SDKs](https://docs.magichour.ai/). |
 | **Orkas** | [orkas.ai](https://orkas.ai/?source=gh_jatools) | MIT-licensed desktop workspace that coordinates AI specialists to turn project files into briefs, reports, and editable slides. |
+| **Tattoo Stencil Online** | [tattoostencilonline.com](https://tattoostencilonline.com/) | Free browser-based tattoo stencil maker with local photo-to-stencil extraction, AI custom flash generation, virtual skin try-on, and 1:1 thermal PDF export (no signup or watermark). |
 
 ### Developer APIs
 
