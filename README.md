@@ -35,6 +35,12 @@ A curated collection of open source software and AI tools I've found useful. Gre
 | **Kilobat CLI** | [GitHub](https://github.com/seifip/kilobat-cli) | macOS network diagnostics with JSON output and a local MCP server. |
 |**NetworkTests**|[link](https://networktests.com)|Free browser-based packet loss, latency and jitter test over UDP/WebRTC, plus MTR, DNS and VPN/DNS-leak diagnostics; no signup.|
 
+### AI App Builders & Starters
+
+| Name | Link | Description |
+|------|------|-------------|
+| **A7s Builder** | [GitHub](https://github.com/A7s-AI/a7s-builder) | MIT-licensed, agent-native full-stack AI product generator and SaaS starter built on Cloudflare Workers, D1, R2, Queues, and Containers (using the official `cf` CLI), with built-in Stripe/Dodo/Waffo billing modes, 8 locales, and an agent guide at [builder.a7s.ai/start.md](https://builder.a7s.ai/start.md). Third-party cloud, AI, and payment fees apply separately. |
+
 ---
 
 ## 🤖 AI Tools
