@@ -1,0 +1,7 @@
+name: Ollama
+url: https://ollama.com
+description: Run open AI models on your own computer with one command. Works on macOS, Windows and Linux, with optional paid cloud models.
+category: AI Coding & Local Models
+pricing: freemium
+open_source: true
+no_signup: true

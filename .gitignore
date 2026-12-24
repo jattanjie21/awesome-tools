@@ -17,3 +17,9 @@ Thumbs.db
 *.log
 npm-debug.log*
 yarn-debug.log*
+
+# Website build
+node_modules/
+dist/
+.astro/
+site/public/logos/

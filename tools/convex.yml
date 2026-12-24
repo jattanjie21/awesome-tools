@@ -1,0 +1,6 @@
+name: Convex
+url: https://www.convex.dev
+description: Reactive backend with a database, server functions, file storage and search, so your app updates live. The [backend source](https://github.com/convex/convex-backend) is available.
+category: Hosting & Backend
+pricing: freemium
+open_source: false

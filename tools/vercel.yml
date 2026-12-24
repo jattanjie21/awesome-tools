@@ -1,0 +1,6 @@
+name: Vercel
+url: https://vercel.com
+description: Deploy websites and apps straight from a Git repo, with automatic builds and a global CDN. The Hobby plan is free.
+category: Hosting & Backend
+pricing: freemium
+open_source: false
