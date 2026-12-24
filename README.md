@@ -63,6 +63,7 @@ A curated collection of open source software and AI tools I've found useful. Gre
 | **Magic Hour** | [magichour.ai](https://magichour.ai/) | Browser-based AI video, image, and audio creation and editing platform (text-to-video, image-to-video, lip sync, AI image editor, voice generator) with a free tier and [API/SDKs](https://docs.magichour.ai/). |
 | **CarveRelief** | [carverelief.com](https://carverelief.com/image-to-stl) | Turn an image into a flat-backed STL relief for printing or CNC. |
 | **Orkas** | [orkas.ai](https://orkas.ai/?source=gh_jatools) | MIT-licensed desktop workspace that coordinates AI specialists to turn project files into briefs, reports, and editable slides. |
+| **Tattoo Stencil Online** | [tattoostencilonline.com](https://tattoostencilonline.com/) | Free browser-based tattoo stencil maker with local photo-to-stencil extraction, AI custom flash generation, virtual skin try-on, and 1:1 thermal PDF export (no signup or watermark). |
 
 ### Developer APIs
 
