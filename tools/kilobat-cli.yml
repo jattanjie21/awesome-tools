@@ -1,0 +1,7 @@
+name: Kilobat CLI
+url: https://github.com/seifip/kilobat-cli
+description: macOS network diagnostics with JSON output and a local MCP server.
+category: Network Diagnostics
+pricing: free
+open_source: true
+no_signup: true

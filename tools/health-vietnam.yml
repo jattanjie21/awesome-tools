@@ -1,0 +1,7 @@
+name: Health Vietnam
+url: https://healthvietnam.com/en/ai-agent
+description: Free zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), OpenAPI 3.1 REST endpoints, 16 browser-private clinical calculators, and 5 CC BY 4.0 `SKILL.md` agent skills ([GitHub](https://github.com/healthvietnam/healthvietnam.com)) across an 8-language medical directory.
+category: Developer APIs
+pricing: free
+open_source: false
+no_signup: true

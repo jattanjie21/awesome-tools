@@ -1,0 +1,65 @@
+name: Add a tool
+description: Suggest a tool for the list. No code needed.
+title: "[Tool] "
+body:
+  - type: markdown
+    attributes:
+      value: Fill this in and a pull request is made for you. A maintainer reviews it before it goes on the site.
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: The tool's own page, without tracking or affiliate codes.
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do?
+      description: One or two plain sentences. Aim for under 160 characters.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        # CATEGORIES:START
+        - "AI Coding & Local Models"
+        - "AI App Builders & Starters"
+        - "Hosting & Backend"
+        - "Google AI Suite"
+        - "Design & Planning"
+        - "Developer APIs"
+        - "Recording & Screen Capture"
+        - "Email & Templates"
+        - "Network Diagnostics"
+        # CATEGORIES:END
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Cost
+      options:
+        - Free
+        - Free tier
+        - Paid
+    validations:
+      required: true
+  - type: checkboxes
+    id: extras
+    attributes:
+      label: Tick all that apply
+      options:
+        - label: It is open source
+        - label: You can use it without signing up
+        - label: I have used this tool
+        - label: I made this tool or work on it

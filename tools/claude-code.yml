@@ -1,0 +1,6 @@
+name: Claude Code
+url: https://claude.com/product/claude-code
+description: Anthropic's agentic coding tool. It understands your codebase, edits files and runs commands from your terminal or IDE.
+category: AI Coding & Local Models
+pricing: paid
+open_source: false

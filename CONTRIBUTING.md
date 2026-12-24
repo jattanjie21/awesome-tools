@@ -1,60 +1,56 @@
-# Contributing Guidelines
+# Add a tool
 
-Thanks for wanting to contribute to this awesome list! 🙌
+Thanks for helping! There are two ways to do it.
 
-## Before You Add
+## The easy way: fill in a form
 
-Please make sure:
-1. **The tool is real & active** - It should be actively maintained or widely used
-2. **It solves a real problem** - No spam or promotional fluff
-3. **You've tested it** - Personal experience is valuable
-4. **It's in the right category** - Open source goes in "Open Source Software", AI tools in "AI Tools"
+[Open the form](https://github.com/jattanjie21/awesome-tools/issues/new?template=add-tool.yml), answer a few questions and submit. A pull request is made for you.
 
-## How to Add a Tool
+## The Git way: add one file
 
-### Format for Open Source Software
-```markdown
-| **Tool Name** | [link](https://example.com) | Brief one-line description of what it does. |
+Create `tools/your-tool.yml`. You can do this [right on GitHub](https://github.com/jattanjie21/awesome-tools/new/main/tools).
+
+```yaml
+name: Your Tool
+url: https://example.com
+description: One or two plain sentences on what it does.
+category: Developer APIs
+pricing: free
+open_source: true
+no_signup: true
 ```
 
-### Format for AI Tools
-```markdown
-| **Tool Name** | [link](https://example.com) | Brief one-line description of what it does. |
+| Field | What to put |
+|-------|-------------|
+| `name` | The tool's name |
+| `url` | Its own page, without tracking or affiliate codes |
+| `description` | Under 160 characters is best, 400 is the limit. Links and `code` work. |
+| `category` | One from [categories.yml](categories.yml), spelled the same way |
+| `pricing` | `free`, `freemium` (has a free tier) or `paid` |
+| `open_source` | `true` or `false` |
+| `no_signup` | Optional. `true` if it works without an account. |
+
+Don't edit the README tables. They update themselves after your change is merged.
+
+## What gets accepted
+
+- Tools that are maintained and solve a real problem
+- Tools that are free or have a generous free tier
+- Tools you have used yourself
+- Your own tool is welcome. Please say that you made it.
+- No affiliate links or sponsored entries
+
+## Report a problem
+
+Found a dead link or something out of date? [Open an issue](https://github.com/jattanjie21/awesome-tools/issues/new), or edit the tool's file and send a pull request.
+
+## Run the website on your computer
+
+You need [Node.js](https://nodejs.org) 22.23.4 or newer.
+
+```bash
+npm install
+npm run dev      # then open http://localhost:4321/awesome-tools/
+npm run check    # checks every file in tools/
+npm run links    # checks every link
 ```
-
-### Example PR
-1. Fork the repo
-2. Edit `README.md` in the appropriate section
-3. Add your tool following the format above
-4. Commit: `git commit -m "Add: YourToolName - brief reason"`
-5. Push and create a pull request
-
-### PR Description Template
-```
-## Added
-- Tool name & link
-
-## Why
-Brief explanation of why this tool is useful and deserves to be in this list.
-
-## Tested
-Yes/No - Have you personally used this tool?
-```
-
-## Reporting Issues
-
-Found a broken link or outdated tool? Open an issue with:
-- Tool name
-- What's wrong (broken link, inactive, etc.)
-- Suggested fix (if you have one)
-
-## Quality Standards
-
-- **No affiliate links or sponsored content**
-- **Keep descriptions short** (1-2 sentences max)
-- **Tools should be free or have a generous free tier**
-- **Open source tools should have clear documentation**
-
----
-
-Thanks for keeping this list awesome! 🚀

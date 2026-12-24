@@ -1,0 +1,55 @@
+# Turns an "Add a tool" issue into a pull request.
+# Needs Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
+name: Tool submission
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+concurrency:
+  group: submission-${{ github.event.issue.number }}
+jobs:
+  submission:
+    if: github.event.issue.state == 'open' && startsWith(github.event.issue.title, '[Tool]')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+      BRANCH: submission/issue-${{ github.event.issue.number }}
+      MESSAGE_FILE: /tmp/message.md
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - id: tool
+        run: node scripts/submission.mjs
+      - name: Ask for fixes
+        if: steps.tool.outputs.ok == 'false'
+        run: gh issue comment "$ISSUE" --body-file "$MESSAGE_FILE"
+      - name: Open or update the pull request
+        if: steps.tool.outputs.ok == 'true'
+        env:
+          FILE: ${{ steps.tool.outputs.file }}
+          TITLE: ${{ steps.tool.outputs.title }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add -- "$FILE"
+          git commit -m "$TITLE"
+          git push --force origin "$BRANCH"
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$BRANCH" --title "$TITLE" --body-file "$MESSAGE_FILE"
+          else
+            gh pr create --head "$BRANCH" --title "$TITLE" --body-file "$MESSAGE_FILE"
+            gh issue comment "$ISSUE" --body "Thanks! Your tool is ready for review in a pull request."
+          fi
+      # Pull requests made by a bot do not start the Check workflow, so check the link here.
+      - name: Check the link
+        if: steps.tool.outputs.ok == 'true'
+        run: npm run links -- --since origin/main
