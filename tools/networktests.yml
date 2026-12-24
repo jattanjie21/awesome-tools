@@ -1,0 +1,7 @@
+name: NetworkTests
+url: https://networktests.com
+description: Free browser-based packet loss, latency and jitter test over UDP/WebRTC, plus MTR, DNS and VPN/DNS-leak diagnostics; no signup.
+category: Network Diagnostics
+pricing: free
+open_source: false
+no_signup: true

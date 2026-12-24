@@ -1,0 +1,6 @@
+name: Codex
+url: https://openai.com/codex/
+description: OpenAI's coding agent for building features, refactoring and code review. The [command-line version](https://github.com/openai/codex) is open source.
+category: AI Coding & Local Models
+pricing: freemium
+open_source: true

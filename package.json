@@ -1,0 +1,24 @@
+{
+  "name": "awesome-tools",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "npm run logos && astro dev",
+    "build": "npm run check && npm run logos && astro build",
+    "preview": "astro preview",
+    "check": "node scripts/check.mjs",
+    "links": "node scripts/links.mjs",
+    "logos": "node scripts/logos.mjs",
+    "sync": "node scripts/sync.mjs",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "astro": "^7.5.3",
+    "yaml": "^2.9.1"
+  }
+}

@@ -1,0 +1,6 @@
+name: Railway
+url: https://railway.com
+description: Deploy web apps, servers and databases such as Postgres and Redis in one place, with scaling and monitoring built in.
+category: Hosting & Backend
+pricing: freemium
+open_source: false
