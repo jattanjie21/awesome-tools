@@ -57,6 +57,7 @@ A curated list of open source software and AI tools for building faster. Every t
 | **[Free LLM API Hub](https://freellmapihub.com)** | Compare LLM APIs that have a free tier or trial credits: limits, card requirement and the date each one was last checked. | Free |
 | **[Health Vietnam](https://healthvietnam.com/en/ai-agent)** | Free zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), OpenAPI 3.1 REST endpoints, 16 browser-private clinical calculators, and 5 CC BY 4.0 `SKILL.md` agent skills ([GitHub](https://github.com/healthvietnam/healthvietnam.com)) across an 8-language medical directory. | Free |
 | **[HeavyToolz](https://heavytoolz.com)** | Free collection of 43 online tools — PDF, image, text, developer and SEO utilities — with no sign-up. | Free |
+| **[KaomojiCopy](https://kaomojicopy.org/)** | Free, zero-cookie Unicode symbol and Japanese kaomoji library with 1,782 copy-in-one-tap items, a 7-slot Kaomoji Maker, text dividers, and an invisible blank character generator. | Free |
 
 ### Recording & Screen Capture
 
