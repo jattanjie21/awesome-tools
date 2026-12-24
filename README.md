@@ -61,6 +61,7 @@ A curated collection of open source software and AI tools I've found useful. Gre
 | **Kite** | [kite.new](https://kite.new) | Collaborative design tool where AI agents (Claude, ChatGPT, Cursor) draw editable layers in the same file your team edits. Free plan with unlimited editors. |
 | **SpokesX** | [spokesx.com](https://www.spokesx.com/) | AI spokesperson and prompt-based short-form video marketing workspace with reusable AIGC actors, pre-publish review, and [7 free no-login video planning tools](https://www.spokesx.com/tools) (paid studio plans from $35/mo billed yearly or $49/mo monthly). |
 | **Magic Hour** | [magichour.ai](https://magichour.ai/) | Browser-based AI video, image, and audio creation and editing platform (text-to-video, image-to-video, lip sync, AI image editor, voice generator) with a free tier and [API/SDKs](https://docs.magichour.ai/). |
+| **CarveRelief** | [carverelief.com](https://carverelief.com/image-to-stl) | Turn an image into a flat-backed STL relief for printing or CNC. |
 | **Orkas** | [orkas.ai](https://orkas.ai/?source=gh_jatools) | MIT-licensed desktop workspace that coordinates AI specialists to turn project files into briefs, reports, and editable slides. |
 
 ### Developer APIs
