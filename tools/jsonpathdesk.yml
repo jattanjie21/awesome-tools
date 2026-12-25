@@ -1,0 +1,7 @@
+name: JSONPathDesk
+url: https://jsonpathdesk.com/
+description: Look up a value in a JSON document by its JSONPath in the browser. Large integers keep every digit. Keys and indexes only.
+category: Developer APIs
+pricing: free
+open_source: false
+no_signup: true
