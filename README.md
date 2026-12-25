@@ -62,6 +62,7 @@ A curated list of open source software and AI tools for building faster. Every t
 | **[GradeCalculator.top](https://gradecalculator.top/)** | Free, zero-cookie suite of 26 client-side grade and [GPA calculators](https://gradecalculator.top/gpa-calculator), including weighted GPA, final exam targets, EZ Grader, curve histograms, and 8 .edu-verified university GPA scales—saved locally with no sign-up. | Free |
 | **[Health Vietnam](https://healthvietnam.com/en/ai-agent)** | Free zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), OpenAPI 3.1 REST endpoints, 16 browser-private clinical calculators, and 5 CC BY 4.0 `SKILL.md` agent skills ([GitHub](https://github.com/healthvietnam/healthvietnam.com)) across an 8-language medical directory. | Free |
 | **[HeavyToolz](https://heavytoolz.com)** | Free collection of 43 online tools — PDF, image, text, developer and SEO utilities — with no sign-up. | Free |
+| **[JSONPathDesk](https://jsonpathdesk.com/)** | Look up a value in a JSON document by its JSONPath in the browser. Large integers keep every digit. Keys and indexes only. | Free |
 | **[KaomojiCopy](https://kaomojicopy.org/)** | Free, zero-cookie Unicode symbol and Japanese kaomoji library with 1,782 copy-in-one-tap items, a 7-slot Kaomoji Maker, text dividers, and an invisible blank character generator. | Free |
 | **[MarkupSprig](https://markupsprig.com/)** | Convert XML from older APIs and exports to JSON or CSV in the browser. Values stay text, so leading zeros survive. | Free |
 
