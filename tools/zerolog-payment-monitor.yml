@@ -1,0 +1,7 @@
+name: ZeroLog Payment Monitor
+url: https://payment-monitor.zerolog.ch/
+description: Free status API and read-only MCP server for Swiss and European payment rails such as SIC, T2 and TIPS, checked every 5 minutes against official status feeds.
+category: Developer APIs
+pricing: free
+open_source: false
+no_signup: true
