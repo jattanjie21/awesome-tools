@@ -1,0 +1,7 @@
+name: Bitpont Market Data API
+url: https://www.bitpont.com/developers/free-access/
+description: Query [Earn markets](https://www.bitpont.com/earn/) and [bridge networks](https://www.bitpont.com/bridge/) without a key. Transactions can incur fees.
+category: Developer APIs
+pricing: free
+open_source: false
+no_signup: true
