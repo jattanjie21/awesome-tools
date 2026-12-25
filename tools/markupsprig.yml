@@ -1,0 +1,7 @@
+name: MarkupSprig
+url: https://markupsprig.com/
+description: Convert XML from older APIs and exports to JSON or CSV in the browser. Values stay text, so leading zeros survive.
+category: Developer APIs
+pricing: free
+open_source: false
+no_signup: true
