@@ -41,11 +41,13 @@ A curated list of open source software and AI tools for building faster. Every t
 
 | Tool | What it does | Cost |
 |------|--------------|------|
+| **[CadToPage](https://cadtopage.com/)** | Open a 2D DXF or DWG drawing in the browser, see what could not be drawn, and export a fitted A4 PDF. DWG support is partial. | Free |
 | **[CarveRelief](https://carverelief.com/image-to-stl)** | Turn an image into a flat-backed STL relief for printing or CNC. | Paid |
 | **[Kite](https://kite.new)** | Collaborative design tool where AI agents (Claude, ChatGPT, Cursor) draw editable layers in the same file your team edits. Free plan with unlimited editors. | Free tier |
 | **[LandscapioAI](https://www.landscapioai.com/)** | AI landscape design generator for before/after yard visualizations, cost estimates, planting guides, and contractor-ready plans. | Free tier |
 | **[Magic Hour](https://magichour.ai/)** | Browser-based AI video, image, and audio creation and editing platform (text-to-video, image-to-video, lip sync, AI image editor, voice generator) with a free tier and [API/SDKs](https://docs.magichour.ai/). | Free tier |
 | **[Orkas](https://orkas.ai/)** | MIT-licensed desktop workspace that coordinates AI specialists to turn project files into briefs, reports, and editable slides. | Free, open source |
+| **[Prism](https://thamaraiselvans2005.github.io/prism/)** | Compare checkout labels in five languages at different widths and text sizes to see when a fixed-width button needs to wrap. | Free, open source |
 | **[SpokesX](https://www.spokesx.com/)** | AI spokesperson and prompt-based short-form video marketing workspace with reusable AIGC actors, pre-publish review, and [7 free no-login video planning tools](https://www.spokesx.com/tools) (paid studio plans from $35/mo billed yearly or $49/mo monthly). | Paid |
 
 ### Developer APIs
@@ -55,11 +57,13 @@ A curated list of open source software and AI tools for building faster. Every t
 | **[500Toolbox](https://www.500toolbox.com/)** | Free collection of 500+ online tools — PDF, image, converters, calculators, developer utilities and AI tools — mostly running in the browser with no sign-up, plus a REST API and MCP server for AI agents. | Free |
 | **[AITools](https://allaitools.app/)** | Editorially reviewed directory of 107 AI tools across 18 categories with source-verified pricing tiers, side-by-side comparisons, a [Best Free AI Tools](https://allaitools.app/best-free-ai-tools) shortlist, browser-local AI Stack folders, and plain `.md` endpoints. | Free |
 | **[AutoCat](https://autocatsol.com/)** | Free Solana on-chain tools that run in the browser on public RPC data — token scans, holder and bundle checks, priority-fee and slippage figures — plus a read-only MCP server and a zero-dependency CLI for agents. | Free |
+| **[Bitpont Market Data API](https://www.bitpont.com/developers/free-access/)** | Query [Earn markets](https://www.bitpont.com/earn/) and [bridge networks](https://www.bitpont.com/bridge/) without a key. Transactions can incur fees. | Free |
 | **[Free LLM API Hub](https://freellmapihub.com)** | Compare LLM APIs that have a free tier or trial credits: limits, card requirement and the date each one was last checked. | Free |
 | **[GradeCalculator.top](https://gradecalculator.top/)** | Free, zero-cookie suite of 26 client-side grade and [GPA calculators](https://gradecalculator.top/gpa-calculator), including weighted GPA, final exam targets, EZ Grader, curve histograms, and 8 .edu-verified university GPA scales—saved locally with no sign-up. | Free |
 | **[Health Vietnam](https://healthvietnam.com/en/ai-agent)** | Free zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), OpenAPI 3.1 REST endpoints, 16 browser-private clinical calculators, and 5 CC BY 4.0 `SKILL.md` agent skills ([GitHub](https://github.com/healthvietnam/healthvietnam.com)) across an 8-language medical directory. | Free |
 | **[HeavyToolz](https://heavytoolz.com)** | Free collection of 43 online tools — PDF, image, text, developer and SEO utilities — with no sign-up. | Free |
 | **[KaomojiCopy](https://kaomojicopy.org/)** | Free, zero-cookie Unicode symbol and Japanese kaomoji library with 1,782 copy-in-one-tap items, a 7-slot Kaomoji Maker, text dividers, and an invisible blank character generator. | Free |
+| **[MarkupSprig](https://markupsprig.com/)** | Convert XML from older APIs and exports to JSON or CSV in the browser. Values stay text, so leading zeros survive. | Free |
 
 ### Recording & Screen Capture
 
