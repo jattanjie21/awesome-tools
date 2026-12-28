@@ -14,6 +14,7 @@ A curated list of open source software and AI tools for building faster. Every t
 | **[Claude Code](https://claude.com/product/claude-code)** | Anthropic's agentic coding tool. It understands your codebase, edits files and runs commands from your terminal or IDE. | Paid |
 | **[Codex](https://openai.com/codex/)** | OpenAI's coding agent for building features, refactoring and code review. The [command-line version](https://github.com/openai/codex) is open source. | Free tier, open source |
 | **[Ollama](https://ollama.com)** | Run open AI models on your own computer with one command. Works on macOS, Windows and Linux, with optional paid cloud models. | Free tier, open source |
+| **[skillmd-lint](https://github.com/Mine-FNL/skillmd-lint)** | Offline linter for SKILL.md files with 34 rules and a JSON Schema for frontmatter, exiting non-zero for CI. | Free, open source |
 
 ### AI App Builders & Starters
 
