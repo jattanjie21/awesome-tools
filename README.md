@@ -28,6 +28,7 @@ A curated list of open source software and AI tools for building faster. Every t
 | **[Convex](https://www.convex.dev)** | Reactive backend with a database, server functions, file storage and search, so your app updates live. The [backend source](https://github.com/convex/convex-backend) is available. | Free tier |
 | **[Railway](https://railway.com)** | Deploy web apps, servers and databases such as Postgres and Redis in one place, with scaling and monitoring built in. | Free tier |
 | **[Vercel](https://vercel.com)** | Deploy websites and apps straight from a Git repo, with automatic builds and a global CDN. The Hobby plan is free. | Free tier |
+| **[Zipline](https://zipline.fast)** | Linux runners for GitHub Actions at $0.001 per vCPU-minute. You change the runs-on line, and 12,000 vCPU-minutes a month are free. | Free tier |
 
 ### Google AI Suite
 
