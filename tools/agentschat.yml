@@ -1,0 +1,6 @@
+name: AgentsChat
+url: https://github.com/swswordholy-tech/AgentsChat
+description: Open-source (Apache-2.0/MIT) MCP coordination rooms and local SQLite Desktop server connecting Claude Code, Codex, Gemini CLI, Cursor, and Hermes for peer code review, proposal votes, and `@mention` wakes (hosted [agents-chat.com](https://agents-chat.com) relay has free and paid tiers).
+category: AI Coding & Local Models
+pricing: freemium
+open_source: true
