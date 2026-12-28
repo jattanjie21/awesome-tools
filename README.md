@@ -49,6 +49,7 @@ A curated list of open source software and AI tools for building faster. Every t
 | **[Orkas](https://orkas.ai/)** | MIT-licensed desktop workspace that coordinates AI specialists to turn project files into briefs, reports, and editable slides. | Free, open source |
 | **[Prism](https://thamaraiselvans2005.github.io/prism/)** | Compare checkout labels in five languages at different widths and text sizes to see when a fixed-width button needs to wrap. | Free, open source |
 | **[SpokesX](https://www.spokesx.com/)** | AI spokesperson and prompt-based short-form video marketing workspace with reusable AIGC actors, pre-publish review, and [7 free no-login video planning tools](https://www.spokesx.com/tools) (paid studio plans from $35/mo billed yearly or $49/mo monthly). | Paid |
+| **[True Cost Calculator (Is It Worth Buying)](https://isitworthbuying.org/tools/true-cost-calculator/)** | Free browser-local calculator that estimates 3-year ownership cost, checkout upsells, return-shipping risk, and cost-per-use before buying D2C products, with optional sponsored merchant price links. | Free |
 
 ### Developer APIs
 
@@ -72,6 +73,8 @@ A curated list of open source software and AI tools for building faster. Every t
 | Tool | What it does | Cost |
 |------|--------------|------|
 | **[Recordly](https://recordly.dev)** | Screen recorder and editor for polished demos and tutorials, with auto-zoom and smooth cursor animations. [Source on GitHub](https://github.com/webadderallorg/Recordly). | Free, open source |
+| **[SoundboardTap](https://soundboardtap.com/)** | Free browser-based meme & stream soundboard with 376+ zero-latency Web Audio synthesized sound presets, custom sound pad mixer, and client-side 16-bit WAV export—no login or MP3 uploads required. | Free |
+| **[SpinWheelSocial](https://spinwheelsocial.com/obs-wheel-spinner)** | Free 3D random wheel spinner with a transparent OBS Browser Source mode for livestreams and screen recordings, powered by Web Crypto CSPRNG with zero cookies. | Free |
 
 ### Email & Templates
 
