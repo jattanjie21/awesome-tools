@@ -1,0 +1,6 @@
+name: Zipline
+url: https://zipline.fast
+description: Linux runners for GitHub Actions at $0.001 per vCPU-minute. You change the runs-on line, and 12,000 vCPU-minutes a month are free.
+category: Hosting & Backend
+pricing: freemium
+open_source: false
