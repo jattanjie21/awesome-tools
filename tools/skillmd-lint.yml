@@ -1,6 +1,6 @@
 name: skillmd-lint
 url: https://github.com/Mine-FNL/skillmd-lint
-description: Offline linter for SKILL.md files: 34 rules plus a JSON Schema for frontmatter, with a non-zero exit for CI.
+description: Offline linter for SKILL.md files with 34 rules and a JSON Schema for frontmatter, exiting non-zero for CI.
 category: AI Coding & Local Models
 pricing: free
 open_source: true
