@@ -58,6 +58,7 @@ A curated list of open source software and AI tools for building faster. Every t
 | **[500Toolbox](https://www.500toolbox.com/)** | Free collection of 500+ online tools — PDF, image, converters, calculators, developer utilities and AI tools — mostly running in the browser with no sign-up, plus a REST API and MCP server for AI agents. | Free |
 | **[AITools](https://allaitools.app/)** | Editorially reviewed directory of 107 AI tools across 18 categories with source-verified pricing tiers, side-by-side comparisons, a [Best Free AI Tools](https://allaitools.app/best-free-ai-tools) shortlist, browser-local AI Stack folders, and plain `.md` endpoints. | Free |
 | **[AutoCat](https://autocatsol.com/)** | Free Solana on-chain tools that run in the browser on public RPC data — token scans, holder and bundle checks, priority-fee and slippage figures — plus a read-only MCP server and a zero-dependency CLI for agents. | Free |
+| **[BestJSON](https://bestjson.com/)** | Format, validate and minify JSON locally in the browser. Formatting preserves original number tokens. | Free |
 | **[Bitpont Market Data API](https://www.bitpont.com/developers/free-access/)** | Query [Earn markets](https://www.bitpont.com/earn/) and [bridge networks](https://www.bitpont.com/bridge/) without a key. Transactions can incur fees. | Free |
 | **[Free LLM API Hub](https://freellmapihub.com)** | Compare LLM APIs that have a free tier or trial credits: limits, card requirement and the date each one was last checked. | Free |
 | **[GradeCalculator.top](https://gradecalculator.top/)** | Free, zero-cookie suite of 26 client-side grade and [GPA calculators](https://gradecalculator.top/gpa-calculator), including weighted GPA, final exam targets, EZ Grader, curve histograms, and 8 .edu-verified university GPA scales—saved locally with no sign-up. | Free |
@@ -81,6 +82,7 @@ A curated list of open source software and AI tools for building faster. Every t
 | Tool | What it does | Cost |
 |------|--------------|------|
 | **[React Email](https://react.email)** | Build responsive emails using React components. Write emails in JSX with component-based architecture. | Free, open source |
+| **[Real Estate Email Signature Generator](https://realtorsmatch.com/real-estate-email-signature-generator)** | Makes a plain email signature with name, license number, brokerage and links, ready to copy into your mail settings. | Free |
 
 ### Network Diagnostics
 
