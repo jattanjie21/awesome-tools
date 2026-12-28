@@ -1,0 +1,6 @@
+name: Google News Scraper (Apify)
+url: https://apify.com/johnvc/googlenewsapi
+description: Unofficial Google News scraper that searches by keyword and returns headlines, sources, dates and links as JSON, by API or as an MCP tool.
+category: Developer APIs
+pricing: freemium
+open_source: false
