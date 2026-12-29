@@ -1,0 +1,7 @@
+name: Agent Parts Web Search API Request Builder
+url: https://agentparts.dev/data/web-search-requests/
+description: Preview the same query for Exa, Tavily and Brave in cURL, Python or Node.js. Running the examples requires provider keys and may incur charges.
+category: Developer APIs
+pricing: free
+open_source: false
+no_signup: true
