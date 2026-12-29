@@ -1,0 +1,7 @@
+name: "PRD draft editor"
+url: "https://www.purrweb.com/tools/prd/"
+description: "Write a product requirements document with acceptance criteria, constraints and open questions. Download the draft as Markdown or JSON."
+category: "Design & Planning"
+pricing: "free"
+open_source: false
+no_signup: true
