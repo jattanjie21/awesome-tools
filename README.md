@@ -49,6 +49,7 @@ A curated list of open source software and AI tools for building faster. Every t
 | **[CadToPage](https://cadtopage.com/)** | Open a 2D DXF or DWG drawing in the browser, see what could not be drawn, and export a fitted A4 PDF. DWG support is partial. | Free |
 | **[CarveRelief](https://carverelief.com/image-to-stl)** | Turn an image into a flat-backed STL relief for printing or CNC. | Paid |
 | **[ImgAI Video Scene Detection](https://imgai.ai/video-scene-detection)** | Find cuts in a short video and turn the shots into a timed storyboard or CSV to plan the next edit. Processing stays in the browser. | Free |
+| **[Journey map editor](https://www.purrweb.com/tools/journey/)** | Map a user journey stage by stage. Record observations, assumptions and open questions separately, then export the map as CSV or JSON. | Free |
 | **[Kite](https://kite.new)** | Collaborative design tool where AI agents (Claude, ChatGPT, Cursor) draw editable layers in the same file your team edits. Free plan with unlimited editors. | Free tier |
 | **[LandscapioAI](https://www.landscapioai.com/)** | AI landscape design generator for before/after yard visualizations, cost estimates, planting guides, and contractor-ready plans. | Free tier |
 | **[Magic Hour](https://magichour.ai/)** | Browser-based AI video, image, and audio creation and editing platform (text-to-video, image-to-video, lip sync, AI image editor, voice generator) with a free tier and [API/SDKs](https://docs.magichour.ai/). | Free tier |
