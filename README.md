@@ -58,6 +58,7 @@ A curated list of open source software and AI tools for building faster. Every t
 | Tool | What it does | Cost |
 |------|--------------|------|
 | **[500Toolbox](https://www.500toolbox.com/)** | Free collection of 500+ online tools — PDF, image, converters, calculators, developer utilities and AI tools — mostly running in the browser with no sign-up, plus a REST API and MCP server for AI agents. | Free |
+| **[Agent Parts Web Search API Request Builder](https://agentparts.dev/data/web-search-requests/)** | Preview the same query for Exa, Tavily and Brave in cURL, Python or Node.js. Running the examples requires provider keys and may incur charges. | Free |
 | **[AITools](https://allaitools.app/)** | Editorially reviewed directory of 107 AI tools across 18 categories with source-verified pricing tiers, side-by-side comparisons, a [Best Free AI Tools](https://allaitools.app/best-free-ai-tools) shortlist, browser-local AI Stack folders, and plain `.md` endpoints. | Free |
 | **[AutoCat](https://autocatsol.com/)** | Free Solana on-chain tools that run in the browser on public RPC data — token scans, holder and bundle checks, priority-fee and slippage figures — plus a read-only MCP server and a zero-dependency CLI for agents. | Free |
 | **[BestJSON](https://bestjson.com/)** | Format, validate and minify JSON locally in the browser. Formatting preserves original number tokens. | Free |
