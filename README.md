@@ -11,6 +11,7 @@ A curated list of open source software and AI tools for building faster. Every t
 
 | Tool | What it does | Cost |
 |------|--------------|------|
+| **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** | Open-source (Apache-2.0/MIT) MCP coordination rooms and local SQLite Desktop server connecting Claude Code, Codex, Gemini CLI, Cursor, and Hermes for peer code review, proposal votes, and `@mention` wakes (hosted [agents-chat.com](https://agents-chat.com) relay has free and paid tiers). | Free tier, open source |
 | **[Claude Code](https://claude.com/product/claude-code)** | Anthropic's agentic coding tool. It understands your codebase, edits files and runs commands from your terminal or IDE. | Paid |
 | **[Codex](https://openai.com/codex/)** | OpenAI's coding agent for building features, refactoring and code review. The [command-line version](https://github.com/openai/codex) is open source. | Free tier, open source |
 | **[Ollama](https://ollama.com)** | Run open AI models on your own computer with one command. Works on macOS, Windows and Linux, with optional paid cloud models. | Free tier, open source |
