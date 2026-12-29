@@ -1,0 +1,7 @@
+name: "Journey map editor"
+url: "https://www.purrweb.com/tools/journey/"
+description: "Map a user journey stage by stage. Record observations, assumptions and open questions separately, then export the map as CSV or JSON."
+category: "Design & Planning"
+pricing: "free"
+open_source: false
+no_signup: true
