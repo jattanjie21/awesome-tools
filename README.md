@@ -44,6 +44,7 @@ A curated list of open source software and AI tools for building faster. Every t
 
 | Tool | What it does | Cost |
 |------|--------------|------|
+| **[Bunny Sign Signature Generator](https://sign.bunnypdf.com/signature-generator/)** | Draw a handwritten mark with a mouse or touchscreen, set the line thickness and download a transparent PNG for a layout. | Free |
 | **[CadToPage](https://cadtopage.com/)** | Open a 2D DXF or DWG drawing in the browser, see what could not be drawn, and export a fitted A4 PDF. DWG support is partial. | Free |
 | **[CarveRelief](https://carverelief.com/image-to-stl)** | Turn an image into a flat-backed STL relief for printing or CNC. | Paid |
 | **[Kite](https://kite.new)** | Collaborative design tool where AI agents (Claude, ChatGPT, Cursor) draw editable layers in the same file your team edits. Free plan with unlimited editors. | Free tier |
