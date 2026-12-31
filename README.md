@@ -78,6 +78,7 @@ A curated list of open source software and AI tools for building faster. Every t
 | **[JSONPathDesk](https://jsonpathdesk.com/)** | Look up a value in a JSON document by its JSONPath in the browser. Large integers keep every digit. Keys and indexes only. | Free |
 | **[KaomojiCopy](https://kaomojicopy.org/)** | Free, zero-cookie Unicode symbol and Japanese kaomoji library with 1,782 copy-in-one-tap items, a 7-slot Kaomoji Maker, text dividers, and an invisible blank character generator. | Free |
 | **[MarkupSprig](https://markupsprig.com/)** | Convert XML from older APIs and exports to JSON or CSV in the browser. Values stay text, so leading zeros survive. | Free |
+| **[MartLLM](https://martllm.com/)** | One API key and MCP server for AI video, image, music, speech and chat models. Prepaid, pay per request, with a free price check before each job. | Paid |
 | **[ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/)** | Free status API and read-only MCP server for Swiss and European payment rails such as SIC, T2 and TIPS, checked every 5 minutes against official status feeds. | Free |
 
 ### Recording & Screen Capture
