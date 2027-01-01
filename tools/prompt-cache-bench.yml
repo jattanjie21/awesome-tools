@@ -1,0 +1,7 @@
+name: prompt-cache-bench
+url: https://infronai.github.io/prompt-cache-bench/
+description: Browse paired API requests to compare prompt cache use, cost and response times on Infron and OpenRouter. Running new experiments requires paid keys.
+category: Developer APIs
+pricing: free
+open_source: true
+no_signup: true
